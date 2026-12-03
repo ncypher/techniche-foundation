@@ -31,6 +31,17 @@ Do not add payment links or donation forms, a street address, phone numbers, the
 - Fonts: self-hosted in `assets/exit-strategy/fonts/` under the SIL Open Font License. No external requests.
 - The status line appears once, in the page footer.
 
+### App screens on the Exit Strategy page
+
+The "Inside the app" section (`#app`) shows real Trailmap screens. The images are in `assets/exit-strategy/app/`: a full capture and a `-thumb` crop for each screen. `assets/exit-strategy/viewer.js` opens the full capture in a viewer; without it each tile is a plain link to its image.
+
+- Where they came from: a local copy of the Trailmap (`ncypher/exit-strategy-trailmap`, commit `84cf63f`) run against sample data. Nothing was read from the live database. The pictures inside the screens are the app's own seed drawings, marked "Demo placeholder image".
+- `field-map.webp` is page 1 of `docs/samples/field-map-river-point-portrait.pdf` from that repo.
+- On the two coordinator screens the time and location line is blurred.
+- To replace a screen, keep the file names and sizes (full captures are 780 px wide; thumbs are 520 x 747).
+
+Anything added to this section follows the page rules below: sample data only, no people, no report or camp locations.
+
 Rules for this page, on top of the ones above:
 
 - No photos of people, ever. No photos of camps, tents or belongings.
