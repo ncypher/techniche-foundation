@@ -5,7 +5,7 @@ Static site for [technichefoundation.org](https://technichefoundation.org/), ser
 | Path | Page |
 | --- | --- |
 | `index.html` | Home |
-| `exit-strategy/index.html` | Exit Strategy program |
+| `exit-strategy/index.html` | Exit Strategy landing page (its own design, see below) |
 | `small-business/index.html` | Small Business Technology On-Ramp (in development) |
 | `about/index.html` | Mission, legal status, location |
 | `give/index.html` | Giving holding page. **This URL is permanent: printed QR codes point to `/give/`.** |
@@ -23,9 +23,20 @@ The status line must appear verbatim in the footer of every page and in the body
 
 Do not add payment links or donation forms, a street address, phone numbers, the EIN, or anything that identifies people or camp locations.
 
-## Exit Strategy logo
+## Exit Strategy page
 
-The logo is a text placeholder (`.es-wordmark`) in `exit-strategy/index.html`. The comment above it shows the `<img>` to swap in.
+`exit-strategy/index.html` is the Exit Strategy "Landing page" design converted to static HTML. It does not use the shared header, footer or `assets/site.css`. Its layout is inline, as exported from the design. Page basics and fonts are in `assets/exit-strategy/es.css`.
+
+- Art: `assets/exit-strategy/hero.jpg` (wordmark) and `assets/exit-strategy/mark.jpg` (round mark). To change the art, replace those two files and keep the names.
+- Fonts: self-hosted in `assets/exit-strategy/fonts/` under the SIL Open Font License. No external requests.
+- The status line appears once, in the page footer.
+
+Rules for this page, on top of the ones above:
+
+- No photos of people, ever. No photos of camps, tents or belongings.
+- No maps or locations of camps or reports. Public numbers are totals only: bags, pounds, cleanups.
+- Paid crews and funding are plans until they are real. Do not state wages, dates or sponsors as facts.
+- Do not invent statistics.
 
 ## Run locally
 
