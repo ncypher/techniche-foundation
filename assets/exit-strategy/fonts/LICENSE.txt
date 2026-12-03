@@ -1,0 +1,9 @@
+The font files in this folder are redistributed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+
+- Bricolage Grotesque (variable, Latin subset). Copyright The Bricolage Grotesque Project Authors.
+- Public Sans (variable, Latin subset). Copyright The Public Sans Project Authors.
+- Caveat (700, Latin subset). Copyright The Caveat Project Authors.
+
+Files were taken from the Fontsource packages @fontsource-variable/bricolage-grotesque,
+@fontsource-variable/public-sans and @fontsource/caveat.

@@ -1,0 +1,47 @@
+/* Exit Strategy landing page: page basics and self-hosted fonts.
+   Layout lives inline in exit-strategy/index.html, as exported from the design.
+   Fonts are SIL Open Font License 1.1 (see fonts/LICENSE.txt). No external requests. */
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('/assets/exit-strategy/fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Public Sans';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/exit-strategy/fonts/public-sans-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/exit-strategy/fonts/caveat-latin-700-normal.woff2') format('woff2');
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { margin: 0; background: #F5F2ED; }
+img { max-width: 100%; }
+
+a { color: #1B1A17; }
+a:hover { color: #8A3A0F; }
+.es-dark a { color: #F5F2ED; }
+.es-dark a:hover { color: #F2A23A; }
+:focus-visible { outline: 3px solid #8A3A0F; outline-offset: 3px; }
+.es-dark :focus-visible { outline-color: #F2A23A; }
+
+section[id] { scroll-margin-top: 16px; }
+
+.es-skip {
+  position: absolute; left: -999px; top: 0; z-index: 10;
+  background: #1B1A17; color: #F5F2ED; padding: 8px 16px;
+}
+.es-skip:focus { left: 8px; top: 8px; color: #F5F2ED; }
