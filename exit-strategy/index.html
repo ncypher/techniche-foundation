@@ -35,6 +35,7 @@
 <a href="#how" style="text-decoration: none; padding: 10px 0">How it works</a>
 <a href="#crews" style="text-decoration: none; padding: 10px 0">Crews</a>
 <a href="#button" style="text-decoration: none; padding: 10px 0">Technology</a>
+<a href="#app" style="text-decoration: none; padding: 10px 0">The app</a>
 <a href="#roadmap" style="text-decoration: none; padding: 10px 0">Roadmap</a>
 <a href="#involved" style="text-decoration: none; padding: 12px 20px; background: #1B1A17; color: #F5F2ED; border-radius: 999px; font-weight: 700">Get involved</a>
 </nav>
@@ -191,7 +192,7 @@
 <p style="margin: 0; font-family: 'Caveat', cursive; font-size: 30px; font-weight: 700; color: #8A3A0F">the technology</p>
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 64px); line-height: 1.02">One button.<br>No phone required.</h2>
 <p style="margin: 0; color: #4A4740">Each participating camp gets a weatherproof, solar-powered puck with a single big button. Press it and the light blinks — that’s it. The request travels over an open-source Meshtastic mesh network to a base station at a partner building in REO Town, which pings the crew on duty.</p>
-<p style="margin: 0; color: #4A4740">Buttons are on the roadmap. Already in use: the Trailmap, our working map and crew-sheet app for invited volunteers and crews. In public we share totals only: bags, pounds and cleanups.</p>
+<p style="margin: 0; color: #4A4740">Buttons are on the roadmap. Already in use: the Trailmap, our working map and crew-sheet app for invited volunteers and crews. In public we share totals only: bags, pounds and cleanups. <a href="#app">See the app</a>.</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px">
 <li style="padding: 8px 16px; border: 2px solid #1B1A17; border-radius: 999px; font-size: 15px; font-weight: 500">No cell service</li>
 <li style="padding: 8px 16px; border: 2px solid #1B1A17; border-radius: 999px; font-size: 15px; font-weight: 500">No app or SIM</li>
@@ -216,6 +217,86 @@
 </dl>
 </div>
 </div>
+</section>
+
+<!-- INSIDE THE APP
+     Real Trailmap screens, captured from a local copy of the app running on sample data.
+     Rules for anything shown here: sample data only, no people, no report or camp locations.
+     See README, "App screens on the Exit Strategy page". -->
+<section id="app" class="es-dark" style="padding: 96px 24px; background: #1B1A17; color: #F5F2ED; border-bottom: 2px solid #1B1A17">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: 'Caveat', cursive; font-size: 30px; font-weight: 700; color: #E8611A">inside the app</p>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 5vw, 64px); line-height: 1.02">From a photo to a cleared spot.</h2>
+<p style="margin: 0; color: #D9D4CA">The Trailmap is the working app behind the crews. A volunteer reports trash, a coordinator checks it, a crew is scheduled, and the spot is closed with a bag count. It is live for invited volunteers and still being built. These are real screens from the app, filled with sample reports. Select any screen to see it full size.</p>
+</div>
+
+<ol class="es-shots">
+<li>
+<a class="es-shot" href="/assets/exit-strategy/app/report.webp" data-title="01 · Report">
+<img src="/assets/exit-strategy/app/report-thumb.webp" width="520" height="747" loading="lazy" alt="App screen: the Report trash form. A notice reads: No photos of people, ever.">
+</a>
+<span class="es-step">01 · Report</span>
+<h3>A photo and a short note</h3>
+<p>The location comes from the phone, never from the photo. The first thing on the form is the rule: no photos of people, ever.</p>
+</li>
+<li>
+<a class="es-shot" href="/assets/exit-strategy/app/review.webp" data-title="02 · Review">
+<img src="/assets/exit-strategy/app/review-thumb.webp" width="520" height="747" loading="lazy" alt="App screen: a coordinator's review card for a sample report of dumped bags, with a drawn placeholder picture.">
+</a>
+<span class="es-step">02 · Review</span>
+<h3>A person checks every report</h3>
+<p>Nothing reaches a crew until a coordinator verifies it. A report that shows a person or someone’s belongings is rejected and its photo is deleted.</p>
+</li>
+<li>
+<a class="es-shot" href="/assets/exit-strategy/app/schedule.webp" data-title="03 · Schedule">
+<img src="/assets/exit-strategy/app/schedule-thumb.webp" width="520" height="747" loading="lazy" alt="App screen: a pickup date and a crew chosen for a sample report, with a Schedule button.">
+</a>
+<span class="es-step">03 · Schedule</span>
+<h3>A date and a crew</h3>
+<p>Verified reports get a pickup date and a crew. The app prints the crew’s checklist and field map for the day.</p>
+</li>
+<li>
+<a class="es-shot" href="/assets/exit-strategy/app/closed.webp" data-title="04 · Close">
+<img src="/assets/exit-strategy/app/closed-thumb.webp" width="520" height="747" loading="lazy" alt="App screen: a closed sample report showing bags cleared and a timeline from Reported to Closed.">
+</a>
+<span class="es-step">04 · Close</span>
+<h3>Counted and closed</h3>
+<p>The crew records the bags, and the pounds when a load is weighed. Every step stays on the report’s timeline.</p>
+</li>
+</ol>
+
+<div class="es-maps">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.05">What the map shows, and what it never will.</h3>
+<p style="margin: 0; color: #D9D4CA">The map carries what a crew needs to work a stretch of trail: the trail itself, parking, drinking water, river access, and conditions such as flooding.</p>
+<p style="margin: 0; color: #D9D4CA">Where a report came from stays inside the invited crew. We do not publish report locations, and we never publish where anyone is staying. In public we share totals only.</p>
+<p style="margin: 0; font-size: 15px; color: #B9B3A7">Sample data throughout. Pictures marked “Demo placeholder image” are drawings, not photographs. On coordinator screens the time and location line is blurred.</p>
+</div>
+<div class="es-map-pair">
+<figure>
+<a class="es-shot" href="/assets/exit-strategy/app/map.webp" data-title="The crew map">
+<img src="/assets/exit-strategy/app/map-thumb.webp" width="520" height="747" loading="lazy" alt="App screen: a map of the Lansing River Trail with parking, water and river access markers, and no reports.">
+</a>
+<figcaption>The crew map, shown with no reports.</figcaption>
+</figure>
+<figure>
+<a class="es-shot" href="/assets/exit-strategy/app/field-map.webp" data-title="A printed field map" data-wide="1">
+<img src="/assets/exit-strategy/app/field-map-thumb.webp" width="760" height="727" loading="lazy" alt="A printed field map of the River Point area with a grid, a key and a safety box.">
+</a>
+<figcaption>A field map printed from the app. Its footer reads: no report locations, sites or private data are shown.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+
+<dialog id="es-viewer" class="es-viewer" aria-labelledby="es-viewer-title">
+<div class="es-viewer-bar">
+<strong id="es-viewer-title"></strong>
+<button type="button" class="es-viewer-close">Close</button>
+</div>
+<div class="es-viewer-body"></div>
+</dialog>
 </section>
 
 <!-- PILOT AT A GLANCE -->
@@ -362,5 +443,6 @@
 </footer>
 
 </div>
+<script src="/assets/exit-strategy/viewer.js" defer></script>
 </body>
 </html>
