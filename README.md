@@ -38,7 +38,7 @@ The "Inside the app" section (`#app`) shows real Trailmap screens. The images ar
 - Where they came from: a local copy of the Trailmap (`ncypher/exit-strategy-trailmap`, commit `84cf63f`) run against sample data. Nothing was read from the live database. The pictures inside the screens are the app's own seed drawings, marked "Demo placeholder image".
 - `field-map.webp` is page 1 of `docs/samples/field-map-river-point-portrait.pdf` from that repo.
 - On the two coordinator screens the time and location line is blurred.
-- To replace a screen, keep the file names and sizes (full captures are 780 px wide; thumbs are 520 x 747).
+- To replace a screen, keep the file names and sizes. Phone captures are 780 px wide and their thumbs are 520 x 747. The field map is 935 x 1210 and its thumb is 760 x 727.
 
 Anything added to this section follows the page rules below: sample data only, no people, no report or camp locations.
 
